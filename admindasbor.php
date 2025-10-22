@@ -31,7 +31,7 @@ include '../user/boot.php '?>
           <a href="laporan.php" class="list-group-item" target="YG">laporan</a>
           <a href="adminjadwal.php" class="list-group-item" target="YG">update</a>
           <a href="admintransaksi.php" class="list-group-item" target="YG">kelola pembelian</a>
-          <a href="input.php" class="list-group-item" target="YG">kelola pembelian</a>
+          <a href="laporan.php" class="list-group-item" target="YG">kelola pembelian</a>
           <a href="" class="list-group-item warning" target="YG">Log out</a>
       </ul>
     </div>
